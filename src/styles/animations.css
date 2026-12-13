@@ -1,0 +1,30 @@
+@keyframes score-pop {
+  0% { opacity: .5; transform: translateY(5px) scale(.88); }
+  60% { opacity: 1; transform: translateY(-2px) scale(1.08); }
+  100% { opacity: 1; transform: translateY(0) scale(1); }
+}
+@keyframes food-glow {
+  from { box-shadow: 0 0 5px #ffad4580; filter: brightness(1); }
+  to { box-shadow: 0 0 14px #ffad45cc, 0 0 25px #ff6b3540; filter: brightness(1.25); }
+}
+@keyframes overlay-appear {
+  from { opacity: 0; transform: translateY(10px) scale(.97); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+@keyframes food-burst {
+  0% { opacity: 1; transform: scale(.5); }
+  100% { opacity: 0; transform: scale(3); }
+}
+@keyframes points-float {
+  0% { opacity: 1; transform: translate(-50%, 0); }
+  100% { opacity: 0; transform: translate(-50%, -35px); }
+}
+@keyframes cabinet-enter {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes board-shake {
+  0%, 100% { transform: translateX(0); }
+  25%, 75% { transform: translateX(-3px); }
+  50% { transform: translateX(3px); }
+}
